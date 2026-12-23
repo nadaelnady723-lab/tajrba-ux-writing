@@ -1,0 +1,13 @@
+{
+  "name": "tajrba-ux-writing",
+  "displayName": "Tajrba UX Writing",
+  "version": "1.0.0",
+  "description": "Arabic and English UX writing assistant from Tajrba (تچربة): write and review buttons, errors, notifications, empty states, forms, onboarding and voice & tone, grounded in leading UX writing books.",
+  "author": {
+    "name": "Tajrba (تچربة) · Nada Elnady",
+    "url": "https://tajrba.com"
+  },
+  "homepage": "https://tajrba.com",
+  "license": "CC-BY-NC-4.0",
+  "keywords": ["ux-writing", "microcopy", "arabic", "content-design", "voice-and-tone"]
+}
