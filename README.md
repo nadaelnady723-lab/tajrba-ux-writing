@@ -24,20 +24,9 @@ It doesn't only explain the rules: it applies them to your copy, and suggests st
 
 Built on: *Strategic Writing for UX* (Torrey Podmajersky), *Microcopy: The Complete Guide* (Kinneret Yifrah), *Lingoda UX Writing Guide*, *UX Writing: Designing User-Centered Content* (Tham, Howard, Verhulsdonck), *UX for AI* (Greg Nudelman), and Nada Elnady's UX writing book from Tajrba.
 
-## Install
-
-**Claude Code:**
-
-```
-/plugin marketplace add nadaelnady723-lab/tajrba-ux-writing
-/plugin install tajrba-ux-writing@tajrba
-```
-
-**Claude app (web, desktop, mobile):** once the plugin is listed in the Claude plugin directory, search for "Tajrba UX Writing" and select Install.
-
 ## How to use it
 
-After installing, ask Claude for any UX writing task, for example:
+Ask Claude for any UX writing task, for example:
 
 - "Review this error message: Invalid input"
 - «اكتب نص زرار لصفحة الدفع، بالفصحى المبسطة وبصيغة محايدة»
