@@ -1,0 +1,11 @@
+{
+  "name": "tajrba",
+  "owner": { "name": "Tajrba (تچربة) · Nada Elnady", "url": "https://tajrba.com" },
+  "plugins": [
+    {
+      "name": "tajrba-ux-writing",
+      "source": "./",
+      "description": "Arabic and English UX writing assistant from Tajrba (تچربة)."
+    }
+  ]
+}
